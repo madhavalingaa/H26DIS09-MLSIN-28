@@ -42,8 +42,6 @@ Edge Pre-processing: JavaScript / Flutter, Google MediaPipe Tasks API
 
 Training Calibration: PyTorch Lightning, AdamW Optimizer
 
-📂 Repository Structure
-Plaintext
 bcr-arl-deepfake-prevention/
 │
 ├── tier1_edge_agent/               # Mobile/Web client application
@@ -59,6 +57,8 @@ bcr-arl-deepfake-prevention/
 ├── test_endpoint.py                # Pipeline verification script (sends mock tensors)
 ├── requirements.txt                # Python dependencies
 └── README.md
+
+
 🚀 Getting Started (Local & Google Colab)
 1. Install Dependencies
 Clone the repository and install the required server dependencies:
